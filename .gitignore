@@ -1,0 +1,26 @@
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# SQLite database
+*.db
+
+# Logs
+logs/
+*.log
+
+# Duplicate root CSV files
+patients.csv
+appointments.csv
+treatments.csv
+
+# Optional local raw/processed generated data
+data/
+reports/

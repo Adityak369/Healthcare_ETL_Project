@@ -1,0 +1,2 @@
+patients_rows_extracted,appointments_rows_extracted,treatments_rows_extracted,patients_rows_transformed,appointments_rows_transformed,treatments_rows_transformed,invalid_records,rows_loaded
+1100,5500,7500,964,4749,6625,1374,4481
